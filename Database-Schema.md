@@ -1,0 +1,1 @@
+![La-Te schema](https://user-images.githubusercontent.com/105745865/197633119-ed50375a-ad39-42ce-9d01-f9ea54b5a1ba.png)
